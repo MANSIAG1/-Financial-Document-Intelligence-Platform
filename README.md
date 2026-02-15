@@ -182,12 +182,5 @@ We welcome contributions to enhance the platform!
 
 ---
 
-## � Contact
-
-Project Link: [https://github.com/Divyakush2006/Financial-Document-Intelligence](https://github.com/Divyakush2006/Financial-Document-Intelligence)
-
-Developed by **Divyakush Punjabi** - [divyakushpunjabi@gmail.com](mailto:divyakushpunjabi@gmail.com)
-
----
 
 
